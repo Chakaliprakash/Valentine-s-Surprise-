@@ -1,5 +1,16 @@
-# A Birthday Surprise for Sravanthi ♥
-A cinematic, responsive birthday experience made with love by her brother, Prakash.
+<div align="center">
+
+# A Birthday Surprise
+
+<p><em>A personal, responsive birthday experience with a cinematic gallery, tribute, and interactive celebration.</em></p>
+
+[Repository](https://github.com/Chakaliprakash/Valentine-s-Surprise-) · [Issues](https://github.com/Chakaliprakash/Valentine-s-Surprise-/issues) · [Developer portfolio](https://prakash-chakali-portfolio.vercel.app/)
+
+<sub>Prakash Chakali · Project documentation</sub>
+
+</div>
+
+---
 
 ## Experience
 - Cinematic burgundy, champagne-gold and ivory visual theme
@@ -42,3 +53,4 @@ This repository is public. Anyone can view photographs committed to it. Only upl
 
 ---
 Made with endless love by Prakash, for his little sister Sravanthi. ♥
+
